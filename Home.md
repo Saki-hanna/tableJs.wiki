@@ -1,4 +1,4 @@
-## Table Js
+# Table Js
 
-[Installation](how-to-setup)
-[Evolution](evolution)
+## [Installation](how-to-setup)
+## [Evolution](evolution)
